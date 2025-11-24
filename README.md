@@ -1,5 +1,4 @@
 # Design-Analysis-Agorithms-Assignments
-# Design and Analysis of Algorithms
 
 A curated collection of Python implementations for core algorithms developed as part of a university course on Design and Analysis of Algorithms. This repository documents the code, usage, and rationale behind each assignment, and is intended as an educational reference and portfolio of coursework.
 
